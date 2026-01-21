@@ -13,3 +13,9 @@ git push -u origin main
 git remote add origin https://github.com/ahmedpatel72020-jpg/LaganBite.git
 git branch -M main
 git push -u origin main
+
+
+
+git add .
+git commit -m "your message"
+git push
